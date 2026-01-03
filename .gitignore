@@ -1,0 +1,22 @@
+# IDE settings
+.vscode/
+
+# Environment variables (Secrets)
+.env
+
+# Compiled Object files
+*.o
+src/app/processes/ProcessManagement.o
+main.o
+
+# Executables (The binaries generated from your code)
+cryption
+encrypt_decrypt
+encrypt_decrypt_gui
+
+# Logs
+application_log.txt
+
+# Python cache (if you run makeDirs.py)
+__pycache__/
+*.py[cod]
